@@ -1,0 +1,31 @@
+Introduction
+In this project, you will build a Conditional Generative Adversarial Network (cGAN) to generate images of cats or dogs based on class labels. Unlike standard GANs, a cGAN explicitly conditions both the generator and discriminator on label information, enabling controlled image generation.
+
+You will load and preprocess the Cats vs Dogs dataset, implement a conditional GAN architecture, train the model using adversarial learning, and visualise the generated images conditioned on specific labels. The objective is to understand how conditioning improves control over generated outputs and enhances generative modeling capabilities.
+
+Data Description
+The Cats vs Dogs dataset contains over 23,000 labeled images. For this project:
+•    Label 0 = Cat
+•    Label 1 = Dog
+
+The dataset consists of unpaired, labeled RGB images and can be directly loaded using tensorflow_datasets. Images must be resized to a uniform resolution and normalised to prepare them for training the cGAN model.
+
+Task to be performed
+Please download the task Download taskbrief outlining the required steps. 
+Submission Instructions
+Complete the activity as instructed using the Module 37: Graded Mini Project Download Module 37: Graded Mini Projecttemplate.
+
+Once you have completed the activity, please save the file as a PDF and upload it. Name the file as Week 37: Graded Mini Project_[Your last name].
+
+To submit your response: 
+
+Click on the Start Assignment button at the top of this page to make your submission. 
+Upload the PDF document.
+Click on Submit Assignment.
+Suggested time: 60 minutes
+
+Your submission will be considered complete when it meets these criteria:
+
+Includes all the critical elements outlined in the activity instructions and assessment criteria.
+Adheres to the submission length guidelines.
+Is submitted on time.
